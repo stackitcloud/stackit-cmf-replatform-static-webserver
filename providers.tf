@@ -9,4 +9,7 @@ terraform {
 }
 
 provider "stackit" {
+  default_region           = var.region
+  enable_beta_resources    = var.enable_beta_resources
+  service_account_key_path = var.service_account_key_path
 }
